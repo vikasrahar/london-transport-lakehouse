@@ -1,0 +1,6 @@
+*.csv
+*.json
+*.pbix
+.databrickscfg
+.env
+__pycache__/
