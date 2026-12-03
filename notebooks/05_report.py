@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # 05 - Report: KPIs, charts and findings
 # MAGIC Reads the gold tables, draws the charts and writes the results into `README.md`,
