@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # 04 - Gold: answer business questions
 # MAGIC Gold is arranged as a **star schema**: *fact* tables hold things that happened,

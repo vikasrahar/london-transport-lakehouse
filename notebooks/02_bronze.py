@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC # 02 - Bronze: keep what we received
 # MAGIC Think of bronze as a photocopy of the source files. We do **not** fix anything here.
